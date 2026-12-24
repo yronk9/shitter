@@ -23,7 +23,7 @@
 
 ---
 
-Stops you from routing to a mall center or a closed bar. `shitter` checks public access and local hours, picks nearby spots along your drive, and sends coordinates to Apple or Google Maps.
+When you ask for a stop mid-drive, `shitter` screens out bad pins—like the middle of a mall or a locked bar—by checking public access and local hours first, then sends clean coordinates to Apple or Google Maps.
 
 ## What's in the box
 
@@ -31,12 +31,12 @@ Stops you from routing to a mall center or a closed bar. `shitter` checks public
 - **No AI/LLM calls** on lookups (`mcp/server.py` checks hours and straight-line/detour estimates directly).
 - **No home address** in `pins.geojson` or call logs (`logs/detour_calls.jsonl`).
 
-Keep lookups predictable, show caveats (`coord_type`, `opening_hours`, access limits) up front, and don't edit the base GeoJSON just because a door is locked today.
+Keep lookups predictable, show caveats (`coord_type`, `opening_hours`, access limits) up front, and leave the base GeoJSON alone when a door is locked today.
 
 ## Before / after
 
-- **Map apps alone:** Vague building pins, closed spots at night, and annoying back-and-forth.
-- **With `shitter`:** Grouped spots (`Tier 1` chains, `Tier 2` malls/libraries/rec centres, `Tier 3` parks/transit), local hour checks, and direct Maps links.
+- **Map apps alone:** Generic search results, vague building pins, closed spots at night, and extra back-and-forth.
+- **With `shitter`:** Grouped stops (`Tier 1` chains, `Tier 2` malls/libraries/rec centres, `Tier 3` parks/transit), local hour checks, and direct Maps links.
 
 ## Layout
 
