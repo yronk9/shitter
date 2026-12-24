@@ -4,9 +4,6 @@
   "region": "AB",
   "country": "CA",
   "timezone": "America/Edmonton",
-  "schema_version": "1.0.0",
   "cooldown_namespace": "shitter-edmonton",
-  "bbox": [-113.72, 53.39, -113.30, 53.72],
-  "files": { "pins": "pins.geojson" },
-  "copyright": "OSM data © OpenStreetMap contributors (ODbL)."
+  "pins_file": "pins.geojson"
 }
