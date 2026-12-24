@@ -1,0 +1,14 @@
+raw/
+*.osm
+*.pbf
+*.qgs~
+*.qgd
+*.aux
+*.bak
+logs/
+*.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
