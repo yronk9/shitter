@@ -1,7 +1,8 @@
+<h1 align="center">shitter</h1>
+
 <p align="center">
   <img src="assets/logo.png" alt="shitter logo" width="96">
 </p>
-<h1 align="center">shitter</h1>
 
 <p align="center">
   <em>Find a toilet on your route without fighting a map app.</em>
